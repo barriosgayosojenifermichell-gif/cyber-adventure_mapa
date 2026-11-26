@@ -9,6 +9,33 @@ namespace SpriteKind {
     export const Flier = SpriteKind.create()
     export const Bumper = SpriteKind.create()
 }
+/**
+ * =====================
+ */
+/**
+ * =====================
+ */
+/**
+ * VARIABLES
+ * 
+ * doble_salto = True
+ * 
+ * puerta = None
+ * 
+ * puerta_creada = False
+ */
+/**
+ * =====================
+ */
+/**
+ * COMPROBAR SUELO
+ */
+/**
+ * =====================
+ */
+/**
+ * SALTO
+ */
 // =====================
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Bumper, function (sprite, otherSprite) {
     let pixelsToMeters: number;
@@ -166,33 +193,6 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (player2, enemy)
     music.stopAllSounds()
     game.gameOver(false)
 })
-/**
- * SALTO
- */
-/**
- * =====================
- */
-/**
- * VARIABLES
- * 
- * doble_salto = True
- * 
- * puerta = None
- * 
- * puerta_creada = False
- */
-/**
- * =====================
- */
-/**
- * =====================
- */
-/**
- * COMPROBAR SUELO
- */
-/**
- * =====================
- */
 let heroFacingLeft = false
 let bumper: Sprite = null
 let espada: Sprite = null
