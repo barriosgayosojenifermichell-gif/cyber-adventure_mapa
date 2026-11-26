@@ -1,6 +1,6 @@
 {
     "name": "Cyber Adventure_mapa",
-    "version": "0.3.0",
+    "version": "0.1.0",
     "description": "Ya tiene nivel 2",
     "dependencies": {
         "device": "*",
